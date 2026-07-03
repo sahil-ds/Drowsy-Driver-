@@ -1,6 +1,3 @@
-# Drowsy-Driver-
-A Deep Learning-based Driver Drowsiness Detection System using CNN, TensorFlow, OpenCV, and Haar Cascade. The model classifies eye states (open/closed) and detects prolonged eye closure from video input to identify driver fatigue, improving road safety through real-time computer vision and AI.
-
 # 🚗 Driver Drowsiness Detection System
 
 A Deep Learning based Driver Drowsiness Detection System that detects whether a driver's eyes are **Open** or **Closed** using a Convolutional Neural Network (CNN). The system processes images and videos to identify prolonged eye closure and alerts when drowsiness is detected.
